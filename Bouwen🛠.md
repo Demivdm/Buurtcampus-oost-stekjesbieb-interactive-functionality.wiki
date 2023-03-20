@@ -1,0 +1,3 @@
+# Bouwen
+
+Tijdens het bouwen liep ik vast met het opzetten van de ontwikkelomgeving. Nadat ik de juiste bestanden had aangemaakt probeerde ik npm install uit te voeren en kreeg ik een foutmelding. De foutmelding gaf aan dat er bestanden niet gevonden konden worden. Ik heb aan Krijn gevraagd wat er niet goed ging. En toen kwam ik erachter dat ik was vergeten om npm init uit te voeren om een json package aan te maken. Nadat ik init had uitgevoerd en Krijn nog iets heeft aangepast in de module kon ik aan de slag met de core neerzetten.
