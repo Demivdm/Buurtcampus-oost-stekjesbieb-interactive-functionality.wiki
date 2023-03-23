@@ -7,6 +7,10 @@ Tijdens het bouwen liep ik vast met het opzetten van de ontwikkelomgeving. Nadat
 Dit is hoe de eerste pagina met ongestijlde html eruit zag.
 ![core functionality ss](https://user-images.githubusercontent.com/112861166/227181551-219f7a60-3314-4a46-baa0-46121d9f93d9.png)
 
+Hieronder is een afbeelding te zien met het ongestijlde formulier voor de stekjes.
+
+![core functionality form ss](https://user-images.githubusercontent.com/112861166/227186257-4c435e49-532a-444b-a015-ffc4e6f049a2.png)
+
 ### GET
 
 Daarna was mijn volgende stap om een formulier te maken op een andere pagina. Ik wist alleen niet goed hoe ik met node naar een andere pagina moest verwijzen. Ik heb aan Ralph gevraagd hoe hij dit had gedaan, en hij heeft me laten zien dat ik was vergeten een nieuwe route aan te maken.
