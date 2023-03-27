@@ -51,6 +51,7 @@ app.post('/stekjesform', (request, response) => {
 
 Het ging niet goed met het posten van de stekjes. De pagina stuurde niks door omdat er "geen data" was om door te sturen. Dit kwam omdat express niet wist hoe het om moest gaan met json. Dit heb ik opgelost met de volgende regels code;
 
-``` app.use(express.json());
+``` 
+app.use(express.json());
 app.use(express.urlencoded({ extended: true}))
 ```
