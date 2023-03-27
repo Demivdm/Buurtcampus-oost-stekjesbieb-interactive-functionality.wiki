@@ -27,7 +27,7 @@ app is mijn variabel waar express in zit. App haalt /stekjesform op, en ik defin
 
 Wat ik daarna heb proberen te doen is een functie maken om mee te posten. Dit zorgt ervoor dat de gebruiker stekjes kan posten op de detailpagina van de stekjesbieb. Ik heb een post functie gemaakt met hierin een variabel voor de url. Daarna heb ik in deze funtie nog een functie gemaakt die alle informatie uit de body ophaalt, zodat de gebruiker dezelfde pagina weer te zien krijgt nadat er iets is gepost. Vervolgens heb ik een if statement toegevoegd waarin staat waar de gebruiker heen wordt gestuurd bij een succesvolle actie. Hier staat ook een error bericht is voor wanneer de gebruiker iets niet goed heeft ingevuld. 
 
-``` 
+```js
 app.post('/stekjesform', (request, response) => {
   const stekjesUrl = 'https://api.buurtcampus-oost.fdnd.nl/api/v1'
 
