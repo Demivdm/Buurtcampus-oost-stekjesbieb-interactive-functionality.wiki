@@ -55,7 +55,7 @@ Het ging niet goed met het posten van de stekjes. De pagina stuurde niks door om
 app.use(express.json());
 app.use(express.urlencoded({ extended: true}))
 ```
-## Succes message en error message
+### Succes message en error message
 
 Verder heb ik een succes message en een error message toegevoegd. Ik heb dit met de volgende code gedaan;
 
