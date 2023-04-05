@@ -16,7 +16,7 @@ Safari 12.5
 
 ## De bevindingen
 
-** Wat heb ik gevonden**
+**Wat heb ik gevonden**
 
 Alles lijkt meer ingezoomt. Je moet uitzoomen om de website te kunnen bekijken. Navbar staat te dicht bij elkaar, en ziet er niet meer goed uit. Op de macbook zag alles er nog goed uit, en stond op de juiste positie. Alle functies werkten ook nog.
 
