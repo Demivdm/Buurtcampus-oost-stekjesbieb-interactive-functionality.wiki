@@ -55,3 +55,83 @@ Het ging niet goed met het posten van de stekjes. De pagina stuurde niks door om
 app.use(express.json());
 app.use(express.urlencoded({ extended: true}))
 ```
+Verder heb ik een succes message en een error message toegevoegd. Ik heb dit met de volgende code gedaan;
+
+```
+ <% if (posted) { %>
+  <div class="succes-container">
+    <p id="post-succes">
+      Het plaatsen van je stekje is gelukt! Ververs de pagina om je stekje te
+      bekijken
+    </p>
+  </div>
+  <% } %>
+```
+Met een if statement geef ik aan dat wanneer de gebruiker naar de url met ?posted=true erachter gaat de code  eronder uitgevoerd moet worden. In mijn server.js bestand defenieer ik wat "posted" is.
+
+```
+ if (data.success) {
+      // als het posten succesvol was dan wordt de gebruiker naar wordt er posted achter de link geplakt
+      response.redirect('/?posted=true#post-succes')
+    }
+```
+
+Voor de error message heb ik een else aangemaakt met een variabele met newData. In newData vertel ik wat er allemaal in errors zit. Vervolgens vertel ik dat de pagina opnieuw geladen moet worden met de variabele newData erop.
+
+```
+else {
+
+      const newdata = { errors: data.errors, values: newStekje }
+      
+      response.render('plantForm', newdata)
+    }
+```
+
+card flip
+
+Voor de card flip heb ik een aantal divs gemaakt. Ik ben begonnen met een plant-container maken met hierin een plantcard, front en een back. 
+
+
+```html
+<div class="plant-container">
+    <div class="plant-card-flip">
+      <div class="plant-card">
+        <div class="front">
+        </div>
+        <div class="back">
+        </div>
+      </div>
+    </div>
+
+```
+
+Vervolgens heb ik de plant container een background transparent gegeven, zodat deze niet te zien is wanneer de kaartjes omdraaien. Toen heb ik perspective toegevoegd om wat perspectief aan de draaiende kaartjes te geven.
+
+De plant-card div heb ik een transition en een transform style gegeven. Daarnaast heb ik een rotateY gegeven aan de onderdelen die gaan draaien (front,back en plantcard). Ook heb ik een :hover op plantcard gebruikt zodat de animatie activeert wanneer de gebruiker hovert. Verder hebben de front, en back een backface-visibility: none. Dit heb ik gedaan zodat je de achterkant niet ziet wanneer het kaartje gedraaid is. Fun fact backface-visibility werkt niet zonder preserve 3d. Zonder preserve 3d blijf je de achterkant van de kaartjes zien. 
+
+Progressive enhancement
+
+ie de nadruk legt op webinhoud eerst, zodat iedereen toegang heeft tot de basisinhoud en functionaliteit van een webpagina, terwijl gebruikers met extra browserfuncties of snellere internettoegang in plaats daarvan de verbeterde versie ontvangen.
+
+Wanneer de gebruiker op verzenden klikt wordt diegene doorgestuurd naar de homepage met hierop een succes melding. Van zich zelf is dit een vrij harde overgang en springt de gebruiker direct naar het bericht. Het is natuurlijk veel mooier als de pagina rustig voor de gebruiker naar beneden scrolt. Voor deze progressive enhancement heb ik een smooth scroll naar het bericht gemaakt. Dat heb ik op de volgende manier gedaan;
+
+Ik heb een id met post-succes gegeven aan de tekst van de succes message.
+
+```
+<div class="succes-container">
+    <p id="post-succes">
+      Het plaatsen van je stekje is gelukt! Ververs de pagina om je stekje te
+      bekijken
+    </p>
+  </div>
+
+```
+Vervolgens heb ik met een beetje  javascript een variabele gemaakt waarin post-succes wordt opgehaald. Vervolgens heb ik nog een variabele gemaakt met hierin een standaard variabel, een property en een string. Window is een standaard variabel wat bestaat uit een window & typeof. Location is een property die samen met href de locatie van de gebruiker scant.
+
+```js
+const plantList = document.querySelector("#post-succes")
+
+let checkurl = window.location.href;
+
+```
+Daarna heb ik een if statement toegevoegd die uitgevoerd wordt zodra de url ?posted=true bevat. Variabele plantList wordt aangeroepen en de pagina begint bovenaan met scrollen (top:0) naar het element met de id post-succes.
