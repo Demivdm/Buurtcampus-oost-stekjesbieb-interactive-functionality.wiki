@@ -14,7 +14,7 @@ Safari op iphone en safari op macbook
 
 Safari 12.5
 
-## De bevindingen
+### De bevindingen
 
 **Wat heb ik gevonden**
 
