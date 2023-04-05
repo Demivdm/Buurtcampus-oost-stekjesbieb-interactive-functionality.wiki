@@ -135,3 +135,12 @@ let checkurl = window.location.href;
 
 ```
 Daarna heb ik een if statement toegevoegd die uitgevoerd wordt zodra de url ?posted=true bevat. Variabele plantList wordt aangeroepen en de pagina begint bovenaan met scrollen (top:0) naar het element met de id post-succes.
+
+```js
+
+if(checkurl.includes('?posted=true')){
+    
+     plantList.scrollIntoView({behavior: 'smooth', top: '0'})
+    
+    }
+```
