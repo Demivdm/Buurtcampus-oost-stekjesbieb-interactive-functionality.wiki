@@ -6,3 +6,5 @@ Wat ik deze keer nog wel ging toevoegen en uitwerken is een formulier. Hiervan h
 
 ![form breakdown](https://user-images.githubusercontent.com/112861166/226561828-8ba90e14-c384-481f-9be3-ee5f11b4828c.jpg)
 ![form wireflow](https://user-images.githubusercontent.com/112861166/226561833-f96aac50-7c23-43c0-922f-5b71f055bf2c.jpg)
+
+![image](https://user-images.githubusercontent.com/112861166/230325537-cf4c4044-fca7-44d5-824e-1d6df4f0a395.png)
